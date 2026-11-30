@@ -1,0 +1,107 @@
+/* Incluye el relleno y el borde dentro del ancho indicado */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilos generales de toda la página */
+body {
+    margin: 0;
+    padding: 30px;
+    background: linear-gradient(90deg , white, #0874df);
+    color: #10294b;
+    font-family: Arial, sans-serif;
+}
+
+/* Centra y da color al título superior */
+.titulo-pagina {
+    text-align: center;
+    color: #10294b;
+}
+
+/* Barra clara que contiene el logo y el menú */
+.barra-navegacion {
+    width: 80%;
+    margin: 0 auto;
+    padding: 18px 25px;
+    background-color: #eaf6ff;
+    border-radius: 10px;
+
+    /* Coloca el logo a la izquierda y el menú a la derecha */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Apariencia del logo */
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #1266b2;
+}
+
+/* Espacio y color de los enlaces del menú */
+nav a {
+    margin: 0 10px;
+    color: #10294b;
+}
+
+/* Centra la presentación y separa las tarjetas */
+.presentacion {
+    margin: 55px auto;
+    text-align: center;
+}
+
+/* Estilo del título principal */
+h1 {
+    margin-bottom: 15px;
+    color: white;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+/* Tamaño del texto descriptivo */
+.presentacion p {
+    font-size: 20px;
+}
+
+/* Apariencia del enlace que funciona como botón */
+.boton {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 14px 45px;
+    background-color: #0874df;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+/* Centra las tres tarjetas */
+.tarjetas {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Apariencia y tamaño de cada tarjeta */
+.tarjeta {
+    display: inline-block;
+    width: 30%;
+    margin: 8px;
+    padding: 20px;
+    background-color: #f8fcff;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px #3979a0;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* Tamaño de los títulos dentro de las tarjetas */
+.tarjeta h2 {
+    font-size: 20px;
+}
+
+/* Color y espaciado del texto de las tarjetas */
+.tarjeta p {
+    color: #263849;
+    line-height: 1.4;
+}

@@ -1,0 +1,197 @@
+/*Reset basico*/
+*{ /*TODO */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: aliceblue;
+    color: black;
+    height: 100%;
+   overflow: hidden;
+}
+
+/*ocultar input radio*/
+.tab.tab.input{
+    display: none;
+}
+
+/*Header*/
+header{
+    position: fixed; /*No se va a ocultar ni a mover nunca*/
+    top: 0; /*Cero espacio de la ventana hacia abajo*/
+    left: 0%;
+    width: 100%;
+    height: 70px;
+    background-color:aqua;
+    color: aliceblue;
+    z-index: 100; /*Esta propiedad permite que un elemento este sobre los demas*/
+    padding: 0.20px;
+    box-shadow: 0 2px 5px rgba(red, green, blue, alpha);
+}
+
+.logo-area {
+    float: left;
+    height: 100%;
+    display: inline-flex;
+    align-items: center; /*alinea los elementos al centro*/
+    gap: 15px; /*separacion equitativa*/
+}
+
+.logo-area img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #38bdf8;
+    object-fit: cover; /*Llenar el espacio*/
+}
+
+.logo-area h1{
+    font-size: 1.2rem;/*Toma la m como la letra mas ancha del abc y 1cm o 1 em o rem equivale a 16px*/
+    font-weight: 600;
+}
+
+.header-info{
+    float: right;
+    height: 100%;
+    line-height: 70px;
+    font-size: 0.9rem;
+    color: blanchedalmond;
+    margin-right: 15px;
+}
+
+/*Contenedor general de la pagina*/
+.app-container{
+    position: absolute;
+    bottom: 0;
+    width: 100;
+    left: 0;
+    right: 0;
+    top: 70px;
+}
+
+/*Navegacion lateral izquierda*/
+aside{
+    position: relative;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 260px;
+    background-color: #ffffff;
+    border-right: 1px solid #e2e8fe;
+    padding: 20px 0;
+    overflow-y: auto;
+}
+
+aside h3{
+    font-size: 0.8rem;
+    text-transform: uppercase;/*Mayuscula,lowercase miniscula, Capitalize primera mayuscula*/
+    letter-spacing: 1px;/*Espacio entre letras*/
+    color:burlywood;
+    padding: 0 20px 10px 20px;
+}
+
+.tab-label{
+    display: block;
+    padding: 12px 20px;
+    color: darkblue;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-left: 4px solid transparent;
+    user-select: none;
+}
+
+.tab-label:hover{
+    background-color: #e2e8fe;
+    color: darkturquoise;
+}
+
+/*Contenedor de la derecha*/
+main{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 260px;
+    right: 0;
+    background-color: beige;
+    padding: 30px;
+    overflow-y: auto;/*para que determinado caso el scroll solo se vea dentro del cuadro*/
+}
+
+.content-panel {
+    display: none;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px -1px #38bdf8;
+}
+
+.content-panel h2{
+    color: rgb(12, 12, 12);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+/* TODA LA LETRA EN NEGRO COMO PEDISTE */
+.content-panel p, 
+.content-panel h3 {
+    color: black !important;
+}
+
+.content-panel p{
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/*SELECTORES DE ESTADO CAMBIAR DE VISTA*/
+
+/* Ocultar los botones radio */
+.tab-input {
+    display: none;
+}
+
+/* Estilo para la opción seleccionada del menú */
+#tab-inicio:checked ~ .app-container aside label[for="tab-inicio"],
+#tab-nosotros:checked ~ .app-container aside label[for="tab-nosotros"],
+#tab-servicios:checked ~ .app-container aside label[for="tab-servicios"],
+#tab-portafolio:checked ~ .app-container aside label[for="tab-portafolio"],
+#tab-contacto:checked ~ .app-container aside label[for="tab-contacto"] {
+    background-color: #ffffff;
+    color: #38bdf8;
+    border-left-color: blue;
+}
+
+/* Mostrar el panel correspondiente */
+#tab-inicio:checked ~ .app-container main #panel-inicio,
+#tab-nosotros:checked ~ .app-container main #panel-nosotros,
+#tab-servicios:checked ~ .app-container main #panel-servicios,
+#tab-portafolio:checked ~ .app-container main #panel-portafolio,
+#tab-contacto:checked ~ .app-container main #panel-contacto {
+    display: block;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ESTILOS SENCILLOS PARA LOS SERVICIOS */
+.mi-servicio {
+    margin-bottom: 30px;
+}
+
+.mi-servicio img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.mi-servicio h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.mi-servicio p {
+    margin-bottom: 0;
+}

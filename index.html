@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final</title>
+    <link rel="stylesheet" href="CSS/styless.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIOR -->
+    <header class="navbar">
+        <div class="logo">JL</div>
+        <nav>
+            <a href="#inicio">Sobre mí</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#contacto">Contacto</a>
+            <button id="btn-tema" class="btn-tema">Modo oscuro</button>
+        </nav>
+    </header>
+
+    <!-- PRESENTACIÓN INICIAL (Como la imagen de ejemplo) -->
+    <section id="inicio" class="hero">
+        <div class="hero-texto">
+            <h1>Hola, soy <br><span>Joel Londoño</span></h1>
+            <h3>Desarrollador Web</h3>
+            <p>Creo páginas web sencillas, limpias y funcionales utilizando HTML, CSS y JavaScript.</p>
+            <div class="botones">
+                <a href="#proyectos" class="btn-azul">Ver proyectos</a>
+                <a href="#contacto" class="btn-borde">Contactar</a>
+            </div>
+        </div>
+        <div class="hero-foto">
+            <img src="img/perfil.jpg" alt="Foto de perfil">
+        </div>
+    </section>
+
+    <!-- TUS 6 PROYECTOS (Sin imágenes, solo carpetas con target="_blank") -->
+    <section id="proyectos" class="proyectos">
+        <h2>Mis Proyectos</h2>
+        
+        <div class="grid-carpetas">
+            <article class="card">
+                <span class="badge">Carpeta p1</span>
+                <h3>Proyecto 1</h3>
+                <p>Descripción corta del proyecto 1.</p>
+                <a href="p1/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+
+            <article class="card">
+                <span class="badge">Carpeta p2</span>
+                <h3>Proyecto 2</h3>
+                <p>Descripción corta del proyecto 2.</p>
+                <a href="p2/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+
+            <article class="card">
+                <span class="badge">Carpeta p3</span>
+                <h3>Proyecto 3</h3>
+                <p>Descripción corta del proyecto 3.</p>
+                <a href="p3/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+
+            <article class="card">
+                <span class="badge">Carpeta p4</span>
+                <h3>Proyecto 4</h3>
+                <p>Descripción corta del proyecto 4.</p>
+                <a href="p4/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+
+            <article class="card">
+                <span class="badge">Carpeta p5</span>
+                <h3>Proyecto 5</h3>
+                <p>Descripción corta del proyecto 5.</p>
+                <a href="p5/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+
+            <article class="card">
+                <span class="badge">Carpeta p6</span>
+                <h3>Proyecto 6</h3>
+                <p>Descripción corta del proyecto 6.</p>
+                <a href="p6/index.html" target="_blank">Abrir proyecto</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <footer id="contacto" class="footer">
+        <p> Joel Londoño Alvarez | Medellín, Colombia</p>
+    </footer>
+
+    <script src="JS/app.js"></script>
+</body>
+</html>

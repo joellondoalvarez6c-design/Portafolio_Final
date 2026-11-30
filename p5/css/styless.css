@@ -1,0 +1,60 @@
+/*DEFINICION DE VARIABLES*/
+:root{
+    --color-primario:#4f46e5;
+    --color-fondo-pagina:#eef2ff;
+    --color-fondo-tarjeta: #ffffff;
+    --color-texto:#1e293b;
+    --color-texto-secundario:#64748b;
+    --espaciado: 16px;
+    --radio-borde: 16px;
+}
+
+.oscuro{
+    --color-primario:#4f46e5;
+    --color-fondo-pagina:#0f172a;
+    --color-fondo-tarjeta: #1e291;
+    --color-texto:#f1f5f9;
+    --color-texto-secundario:#94a3b8;
+}
+
+/*Usar las variable*/
+body{
+    background-color: var(--color-fondo-pagina);
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.tarjeta{
+    background-color: var(--color-fondo-tarjeta);
+    color: var(--color-texto);
+    padding: var(--espaciado);
+    border-radius: var(--radio-borde);
+    width: 300px;
+    text-align: center;
+}
+
+.tarjeta_rol{
+    color:var(--color-texto-secundario);
+}
+
+.tarjeta_boton{
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    border-radius: var(--radio-borde);
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+}
+
+#boton-tema{
+    width: 120px;
+    padding: 10px 20px;
+    display: flex;
+    border-radius: var(--radio-borde);
+    cursor: pointer;
+    border: none;
+}

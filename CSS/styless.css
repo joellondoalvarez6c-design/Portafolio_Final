@@ -1,0 +1,264 @@
+/* Ajustes básicos para que todo mida parejo y no haya espacios raros */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fondo oscuro inicial y texto claro por defecto */
+body {
+  background-color: #0b1120;
+  color: #f8fafc;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Barra de navegación superior */
+.navbar {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #818cf8;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navbar nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.98rem;
+}
+
+.navbar nav a:hover {
+  color: #ffffff;
+}
+
+/* Botón para alternar entre modo claro y oscuro */
+.btn-tema {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background-color: #1e293b;
+  color: #f8fafc;
+  font-size: 0.92rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-tema:hover {
+  border-color: #6366f1;
+}
+
+/* Sección principal de presentación */
+.hero {
+  max-width: 1000px;
+  margin: 36px auto;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  flex-wrap: wrap;
+}
+
+.hero-texto {
+  max-width: 560px;
+}
+
+.hero-texto h1 {
+  font-size: 2.7rem;
+  line-height: 1.15;
+}
+
+.hero-texto h1 span {
+  color: #6366f1;
+}
+
+.hero-texto h3 {
+  color: #94a3b8;
+  font-size: 1.15rem;
+  font-weight: normal;
+  margin: 12px 0 16px;
+}
+
+.hero-texto p {
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.botones {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-azul {
+  background-color: #4f46e5;
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-azul:hover {
+  background-color: #4338ca;
+}
+
+.btn-borde {
+  border: 1px solid #334155;
+  color: #f8fafc;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn-borde:hover {
+  border-color: #64748b;
+}
+
+/* Foto de perfil circular */
+.hero-foto img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #4f46e5;
+}
+
+/* Sección de proyectos */
+.proyectos {
+  max-width: 1000px;
+  margin: 48px auto;
+  padding: 20px;
+}
+
+.proyectos h2 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+/* Cuadrícula que acomoda las tarjetas según el ancho de pantalla */
+.grid-carpetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Cada tarjeta de proyecto */
+.card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.badge {
+  color: #818cf8;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+}
+
+.card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card a {
+  margin-top: auto;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background-color: #4f46e5;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.card a:hover {
+  background-color: #4338ca;
+}
+
+/* Pie de página */
+.footer {
+  max-width: 1000px;
+  margin: 40px auto 0;
+  padding: 28px 20px;
+  text-align: center;
+  color: #94a3b8;
+  border-top: 1px solid #1e293b;
+  font-size: 0.92rem;
+}
+
+/* =========================================
+   MODO CLARO (se activa cuando body tiene la clase "tema-claro")
+   ========================================= */
+body.tema-claro {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+body.tema-claro .navbar nav a {
+  color: #334155;
+}
+
+body.tema-claro .navbar nav a:hover {
+  color: #0f172a;
+}
+
+body.tema-claro .btn-tema {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+body.tema-claro .hero-texto h3,
+body.tema-claro .hero-texto p,
+body.tema-claro .card p,
+body.tema-claro .footer {
+  color: #475569;
+}
+
+body.tema-claro .btn-borde {
+  color: #0f172a;
+  border-color: #94a3b8;
+}
+
+body.tema-claro .btn-borde:hover {
+  border-color: #475569;
+}
+
+body.tema-claro .card {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+}
+
+body.tema-claro .footer {
+  border-top-color: #cbd5e1;
+}

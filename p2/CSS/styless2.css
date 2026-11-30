@@ -1,0 +1,62 @@
+.layout{
+    display: grid;
+    grid-template-columns: 240px 1fr; /*columna fija + flexible*/
+    grid-template-rows: auto 1fr auto; /*cabecera y pie al contenido, main flexible*/
+    grid-template-areas: 
+    "cabecera cabecera"
+    "menu principal"
+    "pie pie";
+    min-height: 100vh;
+    gap: 0;
+}
+
+header {
+    grid-area: cabecera;
+    background-color: #263238;
+    color: #ffffff;
+    padding: 16px;
+}
+
+nav {
+    grid-area: menu; 
+    background-color: #263238;
+    padding: 16px;
+}
+
+main {
+    grid-area: principal;
+    padding: 24px;
+}
+footer {
+    grid-area: pie;
+    background-color: #263238;
+    color: #ffffff;
+    padding: 12px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);/*3 columnas en pantallas grandes*/
+    gap: 20px;
+    padding: 24px;
+}
+
+.producto {
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/*En las pantallas de menos de 800px: 2 columnas*/
+@media (max-width: 800px) {
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*En las pantallas de menos de 500px: 1 columna*/
+@media (max-width: 500px) {
+    .productos {
+        grid-template-columns: 1fr;
+    }
+}
